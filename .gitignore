@@ -1,0 +1,15 @@
+# Credenciales de Firebase (Privado)
+credenciales.json
+google-services.json
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de Android Studio y Gradle
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+.cxx/
